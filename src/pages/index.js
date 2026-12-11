@@ -2,7 +2,6 @@ import Head from 'next/head';
 
 import Hero from '../components/Hero/Hero';
 import Projects from '../components/Projects/Projects';
-import Technologies from '../components/Technologies/Technologies';
 import Experience, { Education } from '../components/TimeLine/TimeLine';
 import { Layout } from '../layout/Layout';
 
@@ -21,7 +20,6 @@ const Home = () => {
         <Hero />
         <Experience />
         <Projects />
-        <Technologies />
         <Education />
       </Layout>
     </>
