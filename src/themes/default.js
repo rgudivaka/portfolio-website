@@ -1,22 +1,27 @@
-export default {
-  // Temp fonts
+const theme = {
   fonts: {
-    title: "Space Grotesk, sans-serif",
-    main: "Space Grotesk, sans-serif"
+    mono: "'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace",
+    sans: "'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif",
+    title: "'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace",
+    main: "'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif",
   },
-  // Colors for layout
   colors: {
-    primary1: "hsl(204,23.8%,95.9%)",
-    background1: "#0F1624",
-    accent1: "hsl(34.9,98.6%,72.9%)",
-    button: "hsl(205.1,100%,36.1%)",
-    background2: "hsl(232.7,27.3%,23.7%)",
+    bg: '#F7F5F0',
+    surface: '#FFFFFF',
+    surfaceMuted: '#EFECE4',
+    border: '#D7D2C6',
+    borderStrong: '#1B1E1C',
+    ink: '#171A18',
+    inkSecondary: '#4A504C',
+    inkMuted: '#6E7470',
+    accent: '#1F5E3B',
   },
-  // Breakpoints for responsive design
   breakpoints: {
     sm: 'screen and (max-width: 640px)',
     md: 'screen and (max-width: 768px)',
     lg: 'screen and (max-width: 1024px)',
-    xl: 'screen and (max-width: 1280px)'
+    xl: 'screen and (max-width: 1280px)',
   },
-}
+};
+
+export default theme;

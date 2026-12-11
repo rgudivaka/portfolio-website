@@ -1,112 +1,114 @@
 import styled from 'styled-components';
 
-export const Img = styled.img`
-  width:100%;
-  height:100%;
-  object-fit: cover;
-  overflow: hidden;
-`
-
-export const GridContainer = styled.section`
-display: grid;
-grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
-padding: 3rem;
-place-items: center;
-column-gap: 2rem;
-row-gap: 3rem;
-@media ${(props) => props.theme.breakpoints.sm} {
+export const ProjectList = styled.div`
   display: flex;
   flex-direction: column;
-  padding: 2rem;
-  padding-bottom: 0;
-}
+  gap: 20px;
+`;
 
-`
-export const BlogCard = styled.div`
-  border-radius: 10px;
-  box-shadow: 3px 3px 20px rgba(80, 78, 78, 0.5);
-  text-align: center;
-  width: 400px;
-  @media ${(props) => props.theme.breakpoints.sm} {
-    width: 100%;
+export const ProjectCard = styled.article`
+  background: ${(props) => props.theme.colors.surface};
+  border: 1px solid ${(props) => props.theme.colors.border};
+`;
+
+export const CardTopRow = styled.div`
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 11px 16px;
+  background: ${(props) => props.theme.colors.surfaceMuted};
+  border-bottom: 1px solid ${(props) => props.theme.colors.border};
+`;
+
+export const ProjectName = styled.h3`
+  font-family: ${(props) => props.theme.fonts.mono};
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: ${(props) => props.theme.colors.ink};
+`;
+
+export const TopRight = styled.div`
+  display: flex;
+  align-items: center;
+  gap: 14px;
+`;
+
+export const DateLabel = styled.span`
+  font-family: ${(props) => props.theme.fonts.mono};
+  font-size: 1.2rem;
+  font-variant-numeric: tabular-nums;
+  color: ${(props) => props.theme.colors.inkMuted};
+`;
+
+export const RepoLink = styled.a`
+  font-family: ${(props) => props.theme.fonts.mono};
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: ${(props) => props.theme.colors.accent};
+  border-bottom: 1px solid transparent;
+
+  &:hover {
+    border-bottom-color: ${(props) => props.theme.colors.accent};
   }
 `;
-export const TitleContent = styled.div`
-  text-align: center;
-  z-index: 20;
-  width: 100%;
 
-`;
+export const CardBody = styled.div`
+  display: grid;
+  grid-template-columns: ${(props) => (props.$hasImage ? '1fr 148px' : '1fr')};
+  gap: 20px;
+  padding: 16px;
+  align-items: start;
 
-
-export const HeaderThree = styled.h3`
-  font-weight: 500;
-  letter-spacing: 2px;
-  color: #9cc9e3;
-  padding: .5rem 0;
-  font-size: ${(props) => props.title ? '3rem' : '2rem'};
-`;
-
-export const Hr = styled.hr`
-  width: 50px;
-  height: 3px;
-  margin: 20px auto;
-  border: 0;
-  background: #d0bb57;
-`;
-
-export const Intro = styled.div`
-  width: 170px;
-  margin: 0 auto;
-  color: #dce3e7;
-  font-family: 'Droid Serif', serif;
-  font-size: 13px;
-  font-style: italic;
-  line-height: 18px;
-`;
-
-
-export const CardInfo = styled.p`
-  width: 100%;
-  padding: 0 50px;
-  color: #e4e6e7;
-  font-style: 2rem;
-  line-height: 24px;
-  text-align: justify;
   @media ${(props) => props.theme.breakpoints.sm} {
-    padding:.3rem
-  
-}
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 14px;
+  }
 `;
 
-
-export const UtilityList = styled.ul`
-  list-style-type: none;
-  padding: 0;
+export const ProjectCopy = styled.div`
   display: flex;
-  justify-content: space-around;
-  margin: 2.5rem 0;
+  flex-direction: column;
+  gap: 12px;
 `;
 
-export const ExternalLinks = styled.a`
-color:#d4c0c0;
-font-size: 1.6rem;
-padding:1rem 1.5rem;
-background: #6b3030;
-border-radius: 15px;
-transition: 0.5s;
-&:hover{
-  background: #801414;
-
-}
+export const RoleLine = styled.span`
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: ${(props) => props.theme.colors.ink};
 `;
 
-export const TagList = styled.ul`
-display: flex;
-justify-content: space-around;
-padding: 2rem;
-`
-export const Tag = styled.li`
-color: #d8bfbf;
-font-size: 1.5rem;
-`
+export const Description = styled.p`
+  font-size: 1.45rem;
+  line-height: 1.6;
+  color: ${(props) => props.theme.colors.inkSecondary};
+`;
+
+export const StackLine = styled.ul`
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+`;
+
+export const StackTag = styled.li`
+  font-family: ${(props) => props.theme.fonts.mono};
+  font-size: 1.15rem;
+  padding: 2px 8px;
+  background: ${(props) => props.theme.colors.bg};
+  border: 1px solid ${(props) => props.theme.colors.border};
+  color: ${(props) => props.theme.colors.inkSecondary};
+`;
+
+export const Thumb = styled.img`
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+  border: 1px solid ${(props) => props.theme.colors.border};
+
+  @media ${(props) => props.theme.breakpoints.sm} {
+    max-width: 160px;
+  }
+`;

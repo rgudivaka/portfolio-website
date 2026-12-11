@@ -1,22 +1,38 @@
 import React from 'react';
 
-import { Section, SectionText, SectionTitle } from '../../styles/GlobalComponents';
-import Button from '../../styles/GlobalComponents/Button';
-import { LeftSection } from './HeroStyles';
+import { profile } from '../../constants/constants';
+import {
+  BioParagraph,
+  HeroWrap,
+  LinkRow,
+  NameHeading,
+  TextLink,
+} from './HeroStyles';
 
-const Hero = (props) => (
-  <Section row nopadding>
-    <LeftSection>
-      <SectionTitle main center>
-        Hello! <br />
-        My Name is Rishi
-      </SectionTitle>
-      <SectionText>
-        I am a recent Northwestern University Computer Science and economics graduate aspiring to become a fullstack developer.  
-      </SectionText>
-      <Button onClick={() => window.location = 'https://www.linkedin.com/in/rishi-g-74ab97124'} >Learn More</Button>
-    </LeftSection>
-  </Section>
+const Hero = () => (
+  <HeroWrap aria-label="Introduction">
+    <NameHeading>{profile.name}</NameHeading>
+    <BioParagraph>{profile.bio}</BioParagraph>
+    <LinkRow>
+      <TextLink
+        href={profile.contact.github}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub ↗
+      </TextLink>
+      <TextLink
+        href={profile.contact.linkedin}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn ↗
+      </TextLink>
+      <TextLink href={`mailto:${profile.contact.email}`}>
+        {profile.contact.email}
+      </TextLink>
+    </LinkRow>
+  </HeroWrap>
 );
 
 export default Hero;
