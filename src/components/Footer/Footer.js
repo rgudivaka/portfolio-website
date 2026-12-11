@@ -1,35 +1,63 @@
 import React from 'react';
-import { AiFillGithub, AiFillInstagram, AiFillLinkedin } from 'react-icons/ai';
 
-import { SocialIcons } from '../Header/HeaderStyles';
-import { CompanyContainer, FooterWrapper, LinkColumn, LinkItem, LinkList, LinkTitle, Slogan, SocialContainer, SocialIconsContainer } from './FooterStyles';
+import { profile } from '../../constants/constants';
+import { SectionLabel } from '../../styles/GlobalComponents';
+import {
+  BottomRow,
+  ContactKey,
+  ContactLink,
+  ContactRow,
+  ContactTable,
+  FooterWrap,
+  TopLink,
+} from './FooterStyles';
 
-const Footer = () => {
-  return (
-    <FooterWrapper>
-      <LinkList>
-        <LinkColumn>
-          <LinkTitle>Call</LinkTitle>
-          <LinkItem href="tel:847-868=5318">847-868-5318</LinkItem>
-        </LinkColumn>
-        <LinkColumn>
-          <LinkTitle>E-Mail</LinkTitle>
-          <LinkItem href="mailto:rishi.gudivaka@gmail.com">rishi.gudivaka@gmail.com</LinkItem>
-        </LinkColumn>
-      </LinkList>
-      <SocialIconsContainer>
-      <SocialContainer>
-          <SocialIcons href="https://github.com/rgudivaka">
-          <AiFillGithub size="3rem" />
-        </SocialIcons>
-        <SocialIcons href="https://linkedin.com/in/rishi-g-74ab97124">
-          <AiFillLinkedin size="3rem" />
-        </SocialIcons>
-      </SocialContainer>
-      </SocialIconsContainer>
-    </FooterWrapper>
+const Footer = () => (
+  <FooterWrap id="contact" aria-labelledby="contact-heading">
+    <SectionLabel id="contact-heading">Contact</SectionLabel>
 
-  );
-};
+    <ContactTable>
+      <ContactRow>
+        <ContactKey>Email</ContactKey>
+        <ContactLink href={`mailto:${profile.contact.email}`}>
+          {profile.contact.email}
+        </ContactLink>
+      </ContactRow>
+
+      <ContactRow>
+        <ContactKey>Phone</ContactKey>
+        <ContactLink href={profile.contact.phoneHref}>
+          {profile.contact.phoneDisplay}
+        </ContactLink>
+      </ContactRow>
+
+      <ContactRow>
+        <ContactKey>GitHub</ContactKey>
+        <ContactLink
+          href={profile.contact.github}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {profile.contact.githubLabel} ↗
+        </ContactLink>
+      </ContactRow>
+
+      <ContactRow>
+        <ContactKey>LinkedIn</ContactKey>
+        <ContactLink
+          href={profile.contact.linkedin}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {profile.contact.linkedinLabel} ↗
+        </ContactLink>
+      </ContactRow>
+    </ContactTable>
+
+    <BottomRow>
+      <TopLink href="#top">Back to top ↑</TopLink>
+    </BottomRow>
+  </FooterWrap>
+);
 
 export default Footer;

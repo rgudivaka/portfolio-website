@@ -1,57 +1,30 @@
 import React from 'react';
-import { AiOutlineSketch } from 'react-icons/ai';
-import { DiFirebase, DiReact, DiZend } from 'react-icons/di';
-import { Section, SectionDivider, SectionText, SectionTitle } from '../../styles/GlobalComponents';
-import { List, ListContainer, ListItem, ListParagraph, ListTitle } from './TechnologiesStyles';
 
-const Technologies = () =>  (
-  <Section id="tech">
-    <SectionDivider divider />
-    <SectionTitle>Technologies</SectionTitle>
-    <SectionText>
-      I've worked with a range a technologies in the web development world.
-      From Back-end To Design
-    </SectionText>
-    <List>
-      <ListItem>
-        <picture>
-          <DiReact size="3rem" />
-        </picture>
-        <ListContainer>
-          <ListTitle>Front-End</ListTitle>
-          <ListParagraph>
-            Experiece with <br />
-            React.js
-          </ListParagraph>
-        </ListContainer>
-      </ListItem>
-      <ListItem>
-        <picture>
-          <DiFirebase size="3rem" />
-        </picture>
-        <ListContainer>
-          <ListTitle>Back-End</ListTitle>
-          <ListParagraph>
-            Experience with <br />
-            Node + SQL
-          </ListParagraph>
-        </ListContainer>
-      </ListItem>
-      <ListItem>
-        <picture>
-          <AiOutlineSketch size="3rem" />
-        </picture>
-        <ListContainer>
-          <ListTitle>UI/UX</ListTitle>
-          <ListParagraph>
-            Experience with <br />
-            tools like Sketch
-          </ListParagraph>
-        </ListContainer>
-      </ListItem>
-    </List>
-    <SectionDivider colorAlt />
-  </Section>
+import { skillGroups } from '../../constants/constants';
+import {
+  ResumeSection,
+  SectionLabel,
+} from '../../styles/GlobalComponents';
+import {
+  CategoryCell,
+  ItemsCell,
+  SkillRow,
+  SkillsTable,
+} from './TechnologiesStyles';
+
+const Technologies = () => (
+  <ResumeSection id="skills" aria-labelledby="skills-heading">
+    <SectionLabel id="skills-heading">Skills</SectionLabel>
+
+    <SkillsTable>
+      {skillGroups.map((group) => (
+        <SkillRow key={group.category}>
+          <CategoryCell>{group.category}</CategoryCell>
+          <ItemsCell>{group.items.join(' · ')}</ItemsCell>
+        </SkillRow>
+      ))}
+    </SkillsTable>
+  </ResumeSection>
 );
 
 export default Technologies;

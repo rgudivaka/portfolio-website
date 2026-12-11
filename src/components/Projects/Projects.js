@@ -1,40 +1,72 @@
 import React from 'react';
 
-import { BlogCard, CardInfo, ExternalLinks, GridContainer, HeaderThree, Hr, Tag, TagList, TitleContent, UtilityList, Img } from './ProjectsStyles';
-import { Section, SectionDivider, SectionTitle } from '../../styles/GlobalComponents';
 import { projects } from '../../constants/constants';
+import {
+  ResumeSection,
+  SectionLabel,
+} from '../../styles/GlobalComponents';
+import {
+  CardBody,
+  CardTopRow,
+  DateLabel,
+  Description,
+  ProjectCard,
+  ProjectCopy,
+  ProjectList,
+  ProjectName,
+  RepoLink,
+  RoleLine,
+  StackLine,
+  StackTag,
+  Thumb,
+  TopRight,
+} from './ProjectsStyles';
 
 const Projects = () => (
-  <Section no padding id="projects">
-    <SectionDivider />
-    <SectionTitle main>Projects</SectionTitle>
-    <GridContainer>
-      {projects.map(({id, image, title, description, tags, source, visit}) => (
-        <BlogCard key = {id}>
-          <Img src = {image} />
-          <TitleContent>
-            <HeaderThree title>{title}</HeaderThree>
-          <Hr />
-          <CardInfo>{description}</CardInfo>
-          <Hr />
-          <div>
-            <TitleContent>Stack</TitleContent>
-            <TagList>
-              {tags.map((tag, i) => (
-                <Tag key = {i}>{tag}</Tag>
-              ))}
-            </TagList>
-          </div>
-          <UtilityList>
-            <ExternalLinks href={visit}>Code</ExternalLinks>
-            <ExternalLinks href={source}>Source</ExternalLinks>
-          </UtilityList>
-          </TitleContent>
-        </BlogCard>
+  <ResumeSection id="projects" aria-labelledby="projects-heading">
+    <SectionLabel id="projects-heading">Projects</SectionLabel>
 
+    <ProjectList>
+      {projects.map((project) => (
+        <ProjectCard key={project.id}>
+          <CardTopRow>
+            <ProjectName>{project.title}</ProjectName>
+            <TopRight>
+              <DateLabel>{project.dates}</DateLabel>
+              {project.source && (
+                <RepoLink
+                  href={project.source}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub ↗
+                </RepoLink>
+              )}
+            </TopRight>
+          </CardTopRow>
+
+          <CardBody $hasImage={Boolean(project.image)}>
+            <ProjectCopy>
+              <RoleLine>{project.role}</RoleLine>
+              <Description>{project.description}</Description>
+              <StackLine aria-label="Technologies used">
+                {project.tags.map((tag) => (
+                  <StackTag key={tag}>{tag}</StackTag>
+                ))}
+              </StackLine>
+            </ProjectCopy>
+
+            {project.image && (
+              <Thumb
+                src={project.image}
+                alt={`${project.title} screenshot`}
+              />
+            )}
+          </CardBody>
+        </ProjectCard>
       ))}
-    </GridContainer>
-  </Section>
+    </ProjectList>
+  </ResumeSection>
 );
 
 export default Projects;
