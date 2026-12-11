@@ -1,10 +1,10 @@
 import styled from 'styled-components';
 
 export const FooterWrap = styled.footer`
-  margin-top: 80px;
+  margin-top: 44px;
 
   @media ${(props) => props.theme.breakpoints.sm} {
-    margin-top: 64px;
+    margin-top: 36px;
   }
 `;
 
