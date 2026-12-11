@@ -5,16 +5,16 @@ export const HeaderBar = styled.header`
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding: 28px 0 18px;
-  margin-bottom: 64px;
+  padding: 20px 0 14px;
+  margin-bottom: 32px;
   border-bottom: 1px solid ${(props) => props.theme.colors.border};
 
   @media ${(props) => props.theme.breakpoints.sm} {
     flex-direction: column;
     align-items: flex-start;
-    gap: 12px;
-    padding: 22px 0 14px;
-    margin-bottom: 48px;
+    gap: 10px;
+    padding: 16px 0 12px;
+    margin-bottom: 24px;
   }
 `;
 

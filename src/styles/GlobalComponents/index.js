@@ -11,8 +11,8 @@ export const SectionLabel = styled.h2`
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: ${(props) => props.theme.colors.ink};
-  padding-bottom: 10px;
-  margin-bottom: 24px;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
   border-bottom: 1.5px solid ${(props) => props.theme.colors.borderStrong};
 `;
 
