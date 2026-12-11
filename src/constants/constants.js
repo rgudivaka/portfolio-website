@@ -90,17 +90,6 @@ export const projects = [
   },
 ];
 
-export const skillGroups = [
-  {
-    category: 'Languages',
-    items: ['Python', 'JavaScript', 'SQL', 'HTML', 'CSS'],
-  },
-  {
-    category: 'Technologies',
-    items: ['React', 'React Native', 'Git', 'Jira', 'BitBucket'],
-  },
-];
-
 export const education = [
   {
     school: 'Northwestern University',

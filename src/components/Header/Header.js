@@ -19,9 +19,6 @@ const Header = () => (
           <NavLink href="#projects">Projects</NavLink>
         </li>
         <li>
-          <NavLink href="#skills">Skills</NavLink>
-        </li>
-        <li>
           <NavLink href="#education">Education</NavLink>
         </li>
         <li>
