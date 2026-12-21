@@ -21,7 +21,7 @@ export const experience = [
         title: 'Google Labs — Flow',
         dates: '2026 – Present',
         summary:
-          'Flow Enterprise infrastructure, collaboration features, and the Scene Builder revamp.',
+          'Flow Enterprise infrastructure, collaboration features, and Scene Builder.',
       },
       {
         title: 'Google One',
