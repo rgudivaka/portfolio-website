@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Rishi Gudivaka',
-  bio: 'Full Stack Software Engineer on the Network DevOps Team at Citigroup. B.S. in Computer Science and Economics from Northwestern University.',
+  bio: 'Software Engineer at Google in New York, building backend and full-stack systems for Google Labs Flow after three and a half years on Google One Android. B.S. in Computer Science and Economics from Northwestern University.',
   contact: {
     phoneDisplay: '847-868-5318',
     phoneHref: 'tel:847-868-5318',
@@ -14,12 +14,37 @@ export const profile = {
 
 export const experience = [
   {
+    company: 'Google',
+    location: 'New York, NY',
+    roles: [
+      {
+        title: 'Software Engineer — Google Labs (Flow)',
+        dates: 'March 2026 – Present',
+        bullets: [
+          'Architected and provisioned an isolated multi-service enterprise backend and dedicated Cloud Spanner database for Flow Enterprise on Vertex AI, enabling enterprise creative studios to onboard with zero binary code divergence, independent CI/CD release gates, and strict IAM, RBAC, and multi-party access controls.',
+          "Engineered core backend APIs and async cascading deletions for Flow's Google I/O Scene Builder launch, and optimized a distributed batch pipeline migrating tens of millions of legacy video records—cutting Cloud Spanner scans by 99%+ and pipeline runtime from over an hour to seconds.",
+          'Built end-to-end enterprise collaboration features (org-isolated directory autocomplete, pre-sign-in identity provisioning, and a real-time in-app notification center across Kotlin, Cloud Spanner, Angular, and TypeScript), eliminating N+1 database reads and formally verifying concurrent sharing transactions with TLA+.',
+        ],
+      },
+      {
+        title: 'Software Engineer — Google One (Android)',
+        dates: 'Sept 2022 – Feb 2026',
+        bullets: [
+          'Engineered asynchronous auth and cookie prefetching, SDK warm-start APIs, and a Room/SQLite persistent cache (+4–12 KiB APK footprint, 100% rollout on Gemini) across Android first-party apps—cutting WebView p95 load latency by 17%–28% across Gmail, Drive, Gemini, and Photos and contributing to a cross-platform Google performance award.',
+          'Owned Android promo caching and refresh architecture in Google Photos, improving 24-hour cache freshness from 58.6% to 92.3% and cutting cache misses 5.3×.',
+          'Co-led Google Photos storage buy-flow and Play Billing SDK migrations (+1.6% signup uplift on primary acquisition flows; 100% rollout of 1-click purchase surfaces with zero regressions) and shipped in-SDK add-on customization flows for YouTube Premium, Workspace, and Nest across 8+ Google apps.',
+          'Co-hosted an Android software engineering intern (converted to full-time), mentored onboarding engineers, and led cross-team quality fix-its.',
+        ],
+      },
+    ],
+  },
+  {
     company: 'Citigroup',
     location: 'Dallas, TX',
     roles: [
       {
         title: 'Full Stack Software Engineer — Network DevOps Team',
-        dates: 'July 2021 – Current',
+        dates: 'July 2021 – Sept 2022',
         bullets: [
           'Implemented centralized page info feature to reduce friction in the web page documentation process.',
           'Developed a feature allowing users to recover deleted records from portal tables, resulting in a 100% decrease in accidental data loss.',

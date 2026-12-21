@@ -12,7 +12,7 @@ const Home = () => {
         <title>Rishi Gudivaka</title>
         <meta
           name="description"
-          content="Rishi Gudivaka — Full Stack Software Engineer on the Network DevOps Team at Citigroup. B.S. in Computer Science and Economics from Northwestern University."
+          content="Rishi Gudivaka — Software Engineer at Google in New York (Google Labs Flow & Google One Android). B.S. in Computer Science and Economics from Northwestern University."
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
       </Head>
