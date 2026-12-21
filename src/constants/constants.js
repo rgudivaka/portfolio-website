@@ -24,7 +24,7 @@ export const experience = [
           'Flow Enterprise infrastructure, collaboration features, and Scene Builder.',
       },
       {
-        title: 'Google One',
+        title: 'Google One Android',
         dates: '2022 – 2026',
         summary:
           'Android SDK performance, caching, and checkout experiences across Google One, Photos, Gmail, Drive, and Gemini.',

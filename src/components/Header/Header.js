@@ -21,9 +21,6 @@ const Header = () => (
         <li>
           <NavLink href="#education">Education</NavLink>
         </li>
-        <li>
-          <NavLink href="#contact">Contact</NavLink>
-        </li>
       </NavList>
     </nav>
   </HeaderBar>
