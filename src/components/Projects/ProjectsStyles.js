@@ -55,15 +55,9 @@ export const RepoLink = styled.a`
 `;
 
 export const CardBody = styled.div`
-  display: grid;
-  grid-template-columns: ${(props) => (props.$hasImage ? '1fr 128px' : '1fr')};
-  gap: 18px;
   padding: 14px 16px;
-  align-items: center;
 
   @media ${(props) => props.theme.breakpoints.sm} {
-    grid-template-columns: 1fr;
-    gap: 12px;
     padding: 12px 14px;
   }
 `;
@@ -72,16 +66,4 @@ export const Description = styled.p`
   font-size: 1.45rem;
   line-height: 1.6;
   color: ${(props) => props.theme.colors.inkSecondary};
-`;
-
-export const Thumb = styled.img`
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  display: block;
-  border: 1px solid ${(props) => props.theme.colors.border};
-
-  @media ${(props) => props.theme.breakpoints.sm} {
-    max-width: 140px;
-  }
 `;

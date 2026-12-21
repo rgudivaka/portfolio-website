@@ -8,7 +8,7 @@ export const profile = {
     github: 'https://github.com/rgudivaka',
     githubLabel: 'github.com/rgudivaka',
     linkedin: 'https://www.linkedin.com/in/rishi-g-74ab97124',
-    linkedinLabel: 'linkedin.com/in/rishi-g-74ab97124',
+    linkedinLabel: 'Rishi Gudivaka',
   },
 };
 
@@ -21,13 +21,13 @@ export const experience = [
         title: 'Google Labs — Flow',
         dates: '2026 – Present',
         summary:
-          "Backend and full-stack engineering for Flow's enterprise infrastructure, Scene Builder launch, large-scale media migrations, and team collaboration.",
+          'Flow Enterprise infrastructure, collaboration features, and the Scene Builder revamp.',
       },
       {
         title: 'Google One',
         dates: '2022 – 2026',
         summary:
-          'Mobile performance, caching, and checkout experiences across Google One, Photos, Gmail, Drive, and Gemini.',
+          'Android SDK performance, caching, and checkout experiences across Google One, Photos, Gmail, Drive, and Gemini.',
       },
     ],
   },
@@ -89,7 +89,6 @@ export const projects = [
     dates: '2020',
     description:
       'Mobile app that helps groups decide where to eat based on custom dining preferences.',
-    image: '/images/NOR.png',
     source: 'https://github.com/cs394-w20/night-out-roulette',
   },
 ];

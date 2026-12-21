@@ -14,7 +14,6 @@ import {
   ProjectList,
   ProjectName,
   RepoLink,
-  Thumb,
   TopRight,
 } from './ProjectsStyles';
 
@@ -41,15 +40,8 @@ const Projects = () => (
             </TopRight>
           </CardTopRow>
 
-          <CardBody $hasImage={Boolean(project.image)}>
+          <CardBody>
             <Description>{project.description}</Description>
-
-            {project.image && (
-              <Thumb
-                src={project.image}
-                alt={`${project.title} screenshot`}
-              />
-            )}
           </CardBody>
         </ProjectCard>
       ))}
