@@ -97,6 +97,6 @@ export const education = [
   {
     school: 'Northwestern University',
     dates: '2017 – 2021',
-    degree: 'B.S. in Computer Science, additional major in Economics',
+    degree: 'B.S. in Computer Science & Economics',
   },
 ];
