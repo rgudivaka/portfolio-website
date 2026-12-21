@@ -6,8 +6,6 @@ import {
   SectionLabel,
 } from '../../styles/GlobalComponents';
 import {
-  BulletItem,
-  BulletList,
   CompanyBox,
   CompanyHeader,
   CompanyName,
@@ -21,6 +19,7 @@ import {
   RoleBlock,
   RoleDates,
   RoleHeader,
+  RoleSummary,
   RoleTitle,
 } from './TimeLineStyles';
 
@@ -42,11 +41,7 @@ export const Experience = () => (
                 <RoleTitle>{role.title}</RoleTitle>
                 <RoleDates>{role.dates}</RoleDates>
               </RoleHeader>
-              <BulletList>
-                {role.bullets.map((bullet, idx) => (
-                  <BulletItem key={idx}>{bullet}</BulletItem>
-                ))}
-              </BulletList>
+              <RoleSummary>{role.summary}</RoleSummary>
             </RoleBlock>
           ))}
         </CompanyBox>

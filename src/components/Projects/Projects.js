@@ -11,14 +11,9 @@ import {
   DateLabel,
   Description,
   ProjectCard,
-  ProjectCopy,
   ProjectList,
   ProjectName,
   RepoLink,
-  RoleLine,
-  StackLine,
-  StackTag,
-  Thumb,
   TopRight,
 } from './ProjectsStyles';
 
@@ -45,23 +40,8 @@ const Projects = () => (
             </TopRight>
           </CardTopRow>
 
-          <CardBody $hasImage={Boolean(project.image)}>
-            <ProjectCopy>
-              <RoleLine>{project.role}</RoleLine>
-              <Description>{project.description}</Description>
-              <StackLine aria-label="Technologies used">
-                {project.tags.map((tag) => (
-                  <StackTag key={tag}>{tag}</StackTag>
-                ))}
-              </StackLine>
-            </ProjectCopy>
-
-            {project.image && (
-              <Thumb
-                src={project.image}
-                alt={`${project.title} screenshot`}
-              />
-            )}
+          <CardBody>
+            <Description>{project.description}</Description>
           </CardBody>
         </ProjectCard>
       ))}

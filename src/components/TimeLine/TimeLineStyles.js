@@ -3,7 +3,7 @@ import styled from 'styled-components';
 export const CompanyStack = styled.div`
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 16px;
 `;
 
 export const CompanyBox = styled.article`
@@ -16,7 +16,7 @@ export const CompanyHeader = styled.div`
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 11px 16px;
+  padding: 10px 16px;
   background: ${(props) => props.theme.colors.surfaceMuted};
   border-bottom: 1px solid ${(props) => props.theme.colors.border};
 `;
@@ -35,7 +35,7 @@ export const LocationText = styled.span`
 `;
 
 export const RoleBlock = styled.div`
-  padding: 16px;
+  padding: 14px 16px;
   border-bottom: 1px solid ${(props) => props.theme.colors.border};
 
   &:last-child {
@@ -43,7 +43,7 @@ export const RoleBlock = styled.div`
   }
 
   @media ${(props) => props.theme.breakpoints.sm} {
-    padding: 14px;
+    padding: 12px 14px;
   }
 `;
 
@@ -53,7 +53,7 @@ export const RoleHeader = styled.div`
   justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
-  margin-bottom: 10px;
+  margin-bottom: 5px;
 `;
 
 export const RoleTitle = styled.span`
@@ -69,25 +69,10 @@ export const RoleDates = styled.span`
   color: ${(props) => props.theme.colors.inkMuted};
 `;
 
-export const BulletList = styled.ul`
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-`;
-
-export const BulletItem = styled.li`
-  position: relative;
-  padding-left: 16px;
+export const RoleSummary = styled.p`
   font-size: 1.45rem;
   line-height: 1.6;
   color: ${(props) => props.theme.colors.inkSecondary};
-
-  &::before {
-    content: '–';
-    position: absolute;
-    left: 0;
-    color: ${(props) => props.theme.colors.inkMuted};
-  }
 `;
 
 export const EduBox = styled.div`
@@ -101,13 +86,13 @@ export const EduRow = styled.div`
   justify-content: space-between;
   gap: 16px;
   flex-wrap: wrap;
-  padding: 16px;
+  padding: 14px 16px;
 `;
 
 export const EduMain = styled.div`
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
 `;
 
 export const EduSchool = styled.span`
@@ -118,6 +103,6 @@ export const EduSchool = styled.span`
 `;
 
 export const EduDegree = styled.span`
-  font-size: 1.5rem;
+  font-size: 1.45rem;
   color: ${(props) => props.theme.colors.inkSecondary};
 `;
